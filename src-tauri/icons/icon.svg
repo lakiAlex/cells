@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<clipPath id="sq"><rect width="1024" height="1024" rx="229"/></clipPath>
+<filter id="rimBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#2a0a3a" flood-opacity=".35"/></filter>
+<filter id="softWhite" x="-30%" y="-30%" width="160%" height="170%">
+  <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2a0a3a" flood-opacity=".3" result="drop"/>
+  <feOffset in="SourceAlpha" dy="-16" result="up"/><feComposite in="SourceAlpha" in2="up" operator="out" result="be"/>
+  <feGaussianBlur in="be" stdDeviation="12" result="beb"/>
+  <feFlood flood-color="var(--shade, #c86ad8)" flood-opacity=".45"/><feComposite in2="beb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="shade"/>
+  <feMerge><feMergeNode in="drop"/><feMergeNode in="shade"/></feMerge>
+</filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6ffc4"/><stop offset="1" stop-color="#1fbf5b"/></linearGradient>
+<linearGradient id="cellBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e1f8e8"/></linearGradient>
+<clipPath id="cellClip"><rect x="272" y="290" width="480" height="460" rx="76"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/><g filter="url(#drop)">
+  <rect x="272" y="290" width="480" height="460" rx="76" fill="url(#cellBody)"/>
+  <g clip-path="url(#cellClip)"><rect x="272" y="290" width="480" height="112" fill="#1fbf5b"/><rect x="272" y="402" width="480" height="14" fill="#0b0712"/>
+    <g stroke="#0b0712" stroke-opacity=".08" stroke-width="8"><line x1="432" y1="416" x2="432" y2="750"/><line x1="592" y1="416" x2="592" y2="750"/><line x1="272" y1="583" x2="752" y2="583"/></g>
+  </g>
+  <rect x="272" y="290" width="480" height="460" rx="76" fill="none" stroke="#0b0712" stroke-width="24"/>
+  <rect x="704" y="704" width="76" height="76" rx="14" fill="#0b0712"/>
+</g>
+<ellipse cx="438" cy="560" rx="32" ry="46" fill="#0b0712"/><ellipse cx="586" cy="560" rx="32" ry="46" fill="#0b0712"/>
+<circle cx="428" cy="544" r="10" fill="#fff"/><circle cx="576" cy="544" r="10" fill="#fff"/>
+<path d="M 478 640 Q 495 662 512 640 Q 529 662 546 640" fill="none" stroke="#0b0712" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="376" cy="630" rx="32" ry="18" fill="#7be29a" opacity=".6"/><ellipse cx="648" cy="630" rx="32" ry="18" fill="#7be29a" opacity=".6"/>
+<rect x="10" y="10" width="1004" height="1004" rx="219" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="10" filter="url(#rimBlur)"/>
+</svg>
