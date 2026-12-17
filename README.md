@@ -1,4 +1,4 @@
-<h1><img src="docs/icon.png" width="44" height="44" align="center" alt=""> Cells</h1>
+<h1><img src="docs/icon.png" width="44" height="47" align="absmiddle" alt=""> Cells</h1>
 
 Cells is a quick, lightweight, open-source spreadsheet editor for macOS. Open and edit CSV files, Excel workbooks and Google Sheets, with more than 300 Excel functions, cell formatting, sorting, filtering and multiple sheets.
 
